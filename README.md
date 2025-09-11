@@ -2,7 +2,7 @@
 
 I'm impatient with repetition and fascinated by surprise.
 
-That mix has led me to explore building systems with internal logic that can produce new outcomes, instead of curating static collections—colors, type scales, components. It's similar to how [Karl Gerstner](https://karlgerstner.ch/) approached his "[visual programs](https://www.lars-mueller-publishers.com/programme-entwerfen?srsltid=AfmBOooOWTSkcLuOl_dIH-djo041W4alT5JTt7CloMTNM0wNgTr5R0Pe)": not as fixed solutions, but as frameworks that keep generating solutions.
+That mix has led me to explore building systems with internal logic that can produce new outcomes, instead of curating static collections—colors, type scales, components. It's similar to how [Karl Gerstner](https://karlgerstner.ch/) approached his "[visual programs](https://www.lars-mueller-publishers.com/programme-entwerfen)": not as fixed solutions, but as frameworks that keep generating solutions.
 
 Color is my laboratory of choice. Choosing colors one by one and checking them against each other always felt slow and brittle. So inspired by Pixel Artist, I started with [RampenSau](https://meodai.github.io/rampensau/), which explores color ramps by cycling hues and easing curves, surfacing palettes I wouldn't have thought to try.
 
@@ -12,4 +12,6 @@ Each of these experiments and my passion for [generative art](https://www.fxhash
 
 This isn't just about speed (though it helps). It's about building conditions where new, sometimes unexpected, solutions can emerge. Encoding relationships instead of results seems to allow more coherence at larger scales, while leaving room for emergence and discovery.
 
-This is still evolving territory. Each tool is just another step toward understanding how we might design not only outcomes, but the processes that generate them.
+I keep coming back to this idea: what if we spent less time making individual decisions and more time designing how decisions get made? Less manual color picking, more relationship building. Less fixed outcomes, more intelligent systems.
+
+Maybe that's all these tools really are—ways to be lazy more intelligently. Ways to automate the boring parts so I can focus on the parts that actually matter: the logic, the relationships, the unexpected combinations that emerge when systems start talking to each other.
